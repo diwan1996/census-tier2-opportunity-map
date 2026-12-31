@@ -159,8 +159,3 @@ print("Part B completed successfully!")
 print("Total Tier-2 Districts:", len(tier2))
 print("State Count:", len(state_table))
 print("Correlation Analysis Completed")
-
-import sys
-sys.path.insert(0, ".")
-print("State Count:", len(state_table))
-print("Correlation Analysis Completed")
