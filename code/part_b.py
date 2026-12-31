@@ -1,6 +1,6 @@
 
 import sys
-sys.path.insert(0, "/content")
+sys.path.insert(0, ".")
 
 import os
 import pandas as pd
