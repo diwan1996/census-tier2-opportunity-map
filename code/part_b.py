@@ -6,7 +6,7 @@ import os
 import pandas as pd
 from helpers import drop_exact_duplicates, fmt
 
-os.makedirs("/content/outputs", exist_ok=True)
+os.makedirs("outputs", exist_ok=True)
 
 # STEP 1: Load datasets
 demo = pd.read_csv("/content/data/demographics_raw.csv")
