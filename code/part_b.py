@@ -9,7 +9,7 @@ from helpers import drop_exact_duplicates, fmt
 os.makedirs("outputs", exist_ok=True)
 
 # STEP 1: Load datasets
-demo = pd.read_csv("/content/data/demographics_raw.csv")
+demo = pd.read_csv("data/demographics_raw.csv")
 econ = pd.read_csv(
     "/content/data/digital_economy_raw.csv",
     keep_default_na=False
