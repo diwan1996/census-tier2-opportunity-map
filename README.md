@@ -60,3 +60,7 @@ Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+python generate_data.py
+python code/part_a.py
+python code/part_b.py
+python code/part_c.py
